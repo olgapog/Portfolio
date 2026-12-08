@@ -53,12 +53,10 @@ h2 {
   @media (max-width: 575.98px) {
     font-size: 2.8rem;
   }
-
 }
 
 #about,
 #projects,
 #contact {
   @include scroll-offset(20rem);
-} 
-
+}
